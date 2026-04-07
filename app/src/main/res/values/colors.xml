@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="screen_background">#FFFFFF</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="primary">#1F1F1F</color>
+    <color name="primary_dark">#1F1F1F</color>
+    <color name="accent">#1D57F3</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="stroke">#EAEAEA</color>
+    <color name="text_dark">#222222</color>
+    <color name="text_muted">#6A6A6A</color>
+    <color name="blue">#1E5BFF</color>
+    <color name="blue_light">#DCE4FF</color>
+    <color name="icon_dark">#505050</color>
+    <color name="light_gray">#F3F3F3</color>
+    <color name="soft_blue">#DCE4FC</color>
+    <color name="success_blue">#3D71F8</color>
+    <color name="shadow_gray">#F1F1F1</color>
+    <color name="brown_one">#8B5E3C</color>
+    <color name="brown_two">#D1A265</color>
+    <color name="gray_one">#26323C</color>
+    <color name="gray_two">#6A7887</color>
+    <color name="black_car">#111111</color>
+    <color name="black_car_two">#4F4F4F</color>
+    <color name="red_one">#B81414</color>
+    <color name="red_two">#F35C48</color>
+</resources>
